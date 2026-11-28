@@ -6,6 +6,8 @@ It is aimed at store owners and developers working on Core Web Vitals (layout sh
 
 Product page: [kishansavaliya.com/magento-2-performance-optimizer.html](https://kishansavaliya.com/magento-2-performance-optimizer.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Font display: adds `font-display:swap` to `@font-face` rules in inline `<style>` blocks of the page body that do not set `font-display`.
@@ -157,7 +159,7 @@ No database tables are created, so none need removing. Configuration values unde
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-performance-optimizer.html](https://kishansavaliya.com/magento-2-performance-optimizer.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-performance-optimizer/issues](https://github.com/mage2sk/module-performance-optimizer/issues)
 
