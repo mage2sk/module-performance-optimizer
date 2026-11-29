@@ -159,7 +159,7 @@ No database tables are created, so none need removing. Configuration values unde
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-performance-optimizer.html](https://kishansavaliya.com/magento-2-performance-optimizer.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-performance-optimizer/issues](https://github.com/mage2sk/module-performance-optimizer/issues)
 
