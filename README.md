@@ -163,6 +163,10 @@ No database tables are created, so none need removing. Configuration values unde
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-performance-optimizer/issues](https://github.com/mage2sk/module-performance-optimizer/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) is written for store administrators and covers installation, verifying the module is active, each configuration field, how each optimization works, troubleshooting, and a CLI reference.
